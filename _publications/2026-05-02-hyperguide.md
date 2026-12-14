@@ -4,15 +4,15 @@ collection: publications
 category: preprints
 permalink: /publication/2026-hyperguide
 date: 2026-05-22
-venue: "arXiv:2605.24140"
-paperurl: "https://arxiv.org/abs/2605.24140"
+venue: "Under review at ICLR 2027"
+paperurl: "https://openreview.net/forum?id=49G8coxaba"
 codeurl: "https://github.com/yuyuliu11037/HyperGuide"
 excerpt: "HyperGuide distills reasoning progress into a hyperbolic geometric signal that guides step-by-step LLM generation, yielding consistent gains especially on deeper reasoning chains."
 authors: "Yuyu Liu, Haotian Xu, Yanan He, Sarang Rajendra Patil, Mengjia Xu, Tengfei Ma"
 tags: ["LLM"]
 ---
 
-\[[Paper](https://arxiv.org/abs/2605.24140)\] \[[Code](https://github.com/yuyuliu11037/HyperGuide)\]
+\[[Paper](https://openreview.net/forum?id=49G8coxaba)\] \[[Code](https://github.com/yuyuliu11037/HyperGuide)\]
 
 ### Abstract (Brief Summary)
 

@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2026-hyperguide
 home_rank: 1
 date: 2026-05-22
-venue: "ICLR 2027"
+venue: "<strong>ICLR 2027</strong>"
 paperurl: "https://openreview.net/forum?id=49G8coxaba"
 codeurl: "https://github.com/yuyuliu11037/HyperGuide"
 excerpt: "HyperGuide distills reasoning progress into a hyperbolic geometric signal that guides step-by-step LLM generation, yielding consistent gains especially on deeper reasoning chains."

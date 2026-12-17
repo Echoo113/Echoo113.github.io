@@ -28,7 +28,10 @@ layout: default
     <a class="section__more" href="{{ base_path }}/publications/">All publications →</a>
   </div>
   <ol class="pub-list">
-    {% assign pubs = site.publications | sort: "date" | reverse %}
+    {% comment %} Pinned papers (home_rank: 1, 2, ...) first, then the rest by date {% endcomment %}
+    {% assign pinned = site.publications | where_exp: "p", "p.home_rank" | sort: "home_rank" %}
+    {% assign others = site.publications | where_exp: "p", "p.home_rank == nil" | sort: "date" | reverse %}
+    {% assign pubs = pinned | concat: others %}
     {% for pub in pubs limit: 4 %}
       {% include pub-item.html pub=pub %}
     {% endfor %}

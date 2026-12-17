@@ -3,6 +3,7 @@ title: "HyperGuide: Hyperbolic Guidance for Efficient Multi-Step Reasoning in La
 collection: publications
 category: conferences
 permalink: /publication/2026-hyperguide
+home_rank: 1
 date: 2026-05-22
 venue: "ICLR 2027"
 paperurl: "https://openreview.net/forum?id=49G8coxaba"

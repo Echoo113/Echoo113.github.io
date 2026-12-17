@@ -1,10 +1,10 @@
 ---
 title: "HyperGuide: Hyperbolic Guidance for Efficient Multi-Step Reasoning in Large Language Models"
 collection: publications
-category: preprints
+category: conferences
 permalink: /publication/2026-hyperguide
 date: 2026-05-22
-venue: "Under review at ICLR 2027"
+venue: "ICLR 2027"
 paperurl: "https://openreview.net/forum?id=49G8coxaba"
 codeurl: "https://github.com/yuyuliu11037/HyperGuide"
 excerpt: "HyperGuide distills reasoning progress into a hyperbolic geometric signal that guides step-by-step LLM generation, yielding consistent gains especially on deeper reasoning chains."

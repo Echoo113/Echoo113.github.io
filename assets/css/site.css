@@ -344,6 +344,33 @@ main.wrap {
   border-top: 1px solid var(--rule);
 }
 
+.pub--fig {
+  display: grid;
+  grid-template-columns: 15rem minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.pub[hidden] { display: none; }
+
+.pub__fig {
+  display: block;
+  min-width: 0;
+  padding: 0.4rem;
+  background: #fff;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  transition: border-color 0.15s ease;
+}
+
+.pub__fig:hover { border-color: var(--accent); }
+
+.pub__fig img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 .pub__title {
   margin: 0;
   font-family: var(--sans);
@@ -609,6 +636,11 @@ main.wrap {
   .page-title { font-size: 2rem; }
 
   .page-title--paper { font-size: 1.5rem; }
+
+  .pub--fig {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.9rem;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

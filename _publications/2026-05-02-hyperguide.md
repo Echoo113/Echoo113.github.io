@@ -8,6 +8,7 @@ date: 2026-05-22
 venue: "<strong>ICLR 2027</strong>"
 paperurl: "https://openreview.net/forum?id=49G8coxaba"
 codeurl: "https://github.com/yuyuliu11037/HyperGuide"
+teaser: "/images/pubs/hyperguide.png"
 excerpt: "HyperGuide distills reasoning progress into a hyperbolic geometric signal that guides step-by-step LLM generation, yielding consistent gains especially on deeper reasoning chains."
 authors: "Yuyu Liu, Haotian Xu, Yanan He, Sarang Rajendra Patil, Mengjia Xu, Tengfei Ma"
 tags: ["LLM"]

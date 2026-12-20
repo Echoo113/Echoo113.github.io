@@ -14,7 +14,9 @@ prose: false
   <button type="button" class="pub-tab" data-filter="AI4Science" aria-pressed="false">AI4Science</button>
 </div>
 
-{% assign pubs = site.publications | sort: "date" | reverse %}
+{% assign pinned = site.publications | where_exp: "p", "p.home_rank" | sort: "home_rank" %}
+{% assign others = site.publications | where_exp: "p", "p.home_rank == nil" | sort: "date" | reverse %}
+{% assign pubs = pinned | concat: others %}
 {% assign groups = pubs | group_by_exp: "p", "p.date | date: '%Y'" %}
 {% for group in groups %}
 <section class="pub-year">

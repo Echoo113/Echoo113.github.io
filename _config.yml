@@ -12,7 +12,7 @@ site_theme               : "default"
 title                    : "Yanan He"
 title_separator          : "-"
 name                     : &name "Yanan He"
-description              : &description "M.S. CS @ Yale | NLP Lab | Advised by Arman Cohan"
+description              : &description "Yanan He, M.S. student in Computer Science at Yale University (Yale NLP Lab)."
 url                      : https://echoo113.github.io
 baseurl                  : ""
 repository               : "Echoo113/Echoo113.github.io"
@@ -116,6 +116,11 @@ social:
   type                   : # Person or Organization (defaults to Person)
   name                   : # If the user or organization name differs from the site's name
   links: # An array of links to social media profiles
+    - "https://scholar.google.com/citations?user=zEtlH9kAAAAJ"
+    - "https://github.com/Echoo113"
+    - "https://www.linkedin.com/in/yanan-he-echoo113/"
+    - "https://orcid.org/0009-0008-6476-1833"
+    - "https://x.com/Echo_Yanan_He"
 
 
 # Analytics

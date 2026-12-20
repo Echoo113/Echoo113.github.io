@@ -10,6 +10,10 @@
   {% assign seo_title = page.title | append: " " | append: site.title_separator | append: " " | append: site.title %}
 {% endif %}
 
+{% if page.seo_title %}
+  {% assign seo_title = page.seo_title %}
+{% endif %}
+
 {% if seo_title %}
   {% assign seo_title = seo_title | markdownify | strip_html | strip_newlines | escape_once %}
 {% endif %}
@@ -41,15 +45,19 @@
 
 <meta property="og:locale" content="{{ site.locale | default: "en" }}">
 <meta property="og:site_name" content="{{ site.title }}">
-<meta property="og:title" content="{{ page.title | default: site.title | markdownify | strip_html | strip_newlines | escape_once }}">
+<meta property="og:title" content="{{ page.seo_title | default: page.title | default: site.title | markdownify | strip_html | strip_newlines | escape_once }}">
 
 {% if seo_url %}
   <link rel="canonical" href="{{ page.url | prepend: seo_url | replace: "/index.html", "/" }}">
   <meta property="og:url" content="{{ page.url | prepend: seo_url | replace: "/index.html", "/" }}">
 {% endif %}
 
-{% if page.excerpt %}
-  <meta property="og:description" name="description" content="{{ seo_description }}">
+{% if seo_description %}
+  <meta name="description" content="{{ seo_description }}">
+  <meta property="og:description" content="{{ seo_description }}">
+{% endif %}
+{% if page.og_image %}
+  <meta property="og:image" content="{{ page.og_image | prepend: base_path }}">
 {% endif %}
 
 {% if site.twitter.username %}
@@ -112,13 +120,19 @@
   </script>
 {% endif %}
 
-{% if site.social %}
+{% if site.social and page.url == "/" %}
   <script type="application/ld+json">
     {
-      "@context" : "http://schema.org",
-      "@type" : "{% if site.social.type %}{{ site.social.type }}{% else %}Person{% endif %}",
-      "name" : "{{ site.social.name | default: site.name }}",
+      "@context" : "https://schema.org",
+      "@type" : "Person",
+      "name" : {{ site.author.name | jsonify }},
+      "alternateName" : "何雅男",
       "url" : {{ seo_url | jsonify }},
+      "image" : {{ "/images/website_photo.JPG" | prepend: seo_url | jsonify }},
+      "jobTitle" : "M.S. Student in Computer Science",
+      "affiliation" : { "@type" : "CollegeOrUniversity", "name" : "Yale University", "url" : "https://www.yale.edu" },
+      "alumniOf" : { "@type" : "CollegeOrUniversity", "name" : "Purdue University", "url" : "https://www.purdue.edu" },
+      "knowsAbout" : ["Large Language Models", "Natural Language Processing", "Parameter-Efficient Fine-Tuning", "Interpretability", "Machine Learning"],
       "sameAs" : {{ site.social.links | jsonify }}
     }
   </script>

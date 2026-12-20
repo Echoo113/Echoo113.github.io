@@ -1,6 +1,9 @@
 ---
 permalink: /
 title: "About"
+seo_title: "Yanan He (何雅男) – Yale University"
+description: "Yanan He (何雅男) is an M.S. student in Computer Science at Yale University, working in the Yale NLP Lab with Prof. Arman Cohan on efficient post-training, interpretability, and reasoning in large language models."
+og_image: "/images/website_photo.JPG"
 layout: home
 redirect_from:
   - /about/
